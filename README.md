@@ -62,7 +62,7 @@
 </div>
  <div align="center">
 <br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{MadisonQuedevez}/count.svg" /></p> 
+<p align="center"><img align="center" src="https://profile-counter.glitch.me/{MadisonQuedevezBR}/count.svg" /></p> 
 <br></div>
 
 ![built](http://ForTheBadge.com/images/badges/built-with-love.svg)&nbsp;![built2](http://ForTheBadge.com/images/badges/built-with-science.svg)&nbsp;
