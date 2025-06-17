@@ -1,6 +1,6 @@
 <div align="center"><img width=20% src="https://www.bing.com/th/id/OGC.21116158daaeb1459b4ec0758505e1ad?pid=1.7&rurl=http%3a%2f%2fi.imgur.com%2fMvMxQ1a.gif&ehk=HMomWORtsNV5HUW%2bMQwuljytqvw2m0Jx5jK06TtA%2fcs%3d"/></div>
  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=D42E05&size=35&center=true&vCenter=true&width=1000&lines=Olá,+sou+Madison+Quedevez!;Estudante+de+Ciência+de+Dados+na+FLAI-AI;Analista+de+Dados+apaixonado+por+resolução+de+problemas;Crio+dashboards+no+Power+BI+e+analiso+dados+estrategicamente;Acredito+em+aprendizado+contínuo+e+novos+desafios;Orgulhosamente+do+Brasil🇧🇷;+Seja+bem-vindo+ao+meu+GitHub!+👨‍💻🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=D42E05&size=35&center=true&vCenter=true&width=1000&lines=Olá,+sou+Madison+Quedevez!;Analista+de+Dados+apaixonado+por+resolução+de+problemas;Crio+dashboards+no+Power+BI+e+analiso+dados+estrategicamente;Acredito+em+aprendizado+contínuo+e+novos+desafios;Orgulhosamente+do+Brasil🇧🇷;+Seja+bem-vindo+ao+meu+GitHub!+👨‍💻🚀)](https://git.io/typing-svg)
 
 
 <div align="center">  
