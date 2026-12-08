@@ -1,6 +1,38 @@
-<div align="center"><img width=20% src="https://www.bing.com/th/id/OGC.21116158daaeb1459b4ec0758505e1ad?pid=1.7&rurl=http%3a%2f%2fi.imgur.com%2fMvMxQ1a.gif&ehk=HMomkORTsNV5HU%2bQMqw1jytqvw2m0JxJ5jK06TtA%2fcs%3d" />
+<div align="center">
+
+# Olá, sou Madison Quedevez 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00BFBF&center=true&vCenter=true&width=900&lines=Ol%C3%A1%2C+sou+Madison+Quedevez!;IA%2C+Dados+e+Vendas;Analista+de+Dados+e+Automa%C3%A7%C3%A3o;Produtos+digitais+com+IA;Conte%C3%BAdo+sobre+IA+e+neg%C3%B3cios)](https://git.io/typing-svg)
+
+**Madison Quedevez | IA, Dados e Vendas**
+
 </div>
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=D42E05&size=35&center=true&vCenter=true&width=1000&lines=Olá,+sou+Madison+Quedevez!;+Analista+de+Dados;+apaixonado+por+resolução+de+problemas;Crio+dashboards+no+Power+BI;+e+analiso+dados+estrategicamente;Acredito+em+aprendizado+contínuo;+e+novos+desafios;Orgulhosamente+do+Brasil🇧🇷;+Seja+bem-vindo+ao+meu+GitHub!+👨‍💻🚀)](https://git.io/typing-svg)
+
+Transformo dados, inteligência artificial e automação em soluções práticas para vender mais, organizar processos e decidir melhor. Meu trabalho conecta análise de dados, desenvolvimento de automações, criação de produtos digitais e conteúdo para redes sociais, sempre com foco em resultado para negócios reais.
+
+## O que eu faço
+
+- 📊 **Análise de dados e dashboards:** Power BI, Python, SQL e Excel para transformar dados em decisões.
+- 🤖 **IA aplicada a negócios:** agentes, prompts e automações para conteúdo, atendimento e vendas.
+- ⚙️ **Automação de processos:** ferramentas e fluxos que eliminam tarefas repetitivas, da conciliação de dados à edição de vídeos.
+- 🛒 **Produtos digitais e vendas online:** criação e venda de materiais digitais e experiência prática com Marketplace.
+- 🎥 **Conteúdo para redes sociais:** IA prática, dados sem complicação e bastidores de vendas no Instagram, Facebook e YouTube.
+
+## Projetos e frentes atuais
+
+- **[Kit IA + Dados que Vendem](https://go.hotmart.com/A108850704O):** material digital com comandos, roteiros e plano prático para usar IA e dados nas vendas.
+- **Agentes e automações com IA:** soluções para apoiar conteúdo, atendimento e processos comerciais.
+- **Esteira de edição de vídeos:** automação em desenvolvimento para transcrição, headlines, legendas e kit de postagem.
+- **Ferramentas para empresas:** estudos e desenvolvimento de soluções de dados e gestão, incluindo SaaS e ERP.
+
+*“Processo e organização, junto com a constância, são a trilha para o sucesso!”*
+
+<div align="center">
+  <a href="https://www.instagram.com/maddisonquedevez/" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/MadisonQuedevez" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/madisonquedevez/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@MadisonQuedevez" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+</div>
 
 #### 📊 Minhas estatísticas
 <div align="center">
@@ -10,10 +42,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=MadisonQuedevezBR&theme=dark&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MadisonQuedevezBR&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15"/>
 </p>
 
 
